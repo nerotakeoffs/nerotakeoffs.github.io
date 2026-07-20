@@ -164,6 +164,9 @@ footer{border-top:1px solid var(--line);padding:44px 0;font-family:var(--mono);f
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 
+/* Capture mode for visual QA screenshots (?shot) */
+html.shot .hero{min-height:0;padding-top:160px}
+
 /* ---------- Reduced motion ---------- */
 @media(prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}

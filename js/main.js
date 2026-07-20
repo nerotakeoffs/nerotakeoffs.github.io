@@ -1,5 +1,11 @@
 // NERO TAKEOFFS — site interactions
 
+// Capture mode (?shot): compacts the full-screen hero so the whole page
+// fits a single tall screenshot. Used for visual QA only.
+if (new URLSearchParams(location.search).has('shot')) {
+  document.documentElement.classList.add('shot');
+}
+
 // Scroll-reveal: elements with .reveal fade up when they enter the viewport.
 const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => {
